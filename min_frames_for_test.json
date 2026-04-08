@@ -1,0 +1,26 @@
+{
+    "AntiSaccade": {
+        "min_frames": 1517,
+        "patient": "20250820081"
+    },
+    "Explore": {
+        "min_frames": 1648,
+        "patient": "20250820081"
+    },
+    "LateralFixation": {
+        "min_frames": 899,
+        "patient": "20250820081"
+    },
+    "ProSaccade": {
+        "min_frames": 1525,
+        "patient": "2025082076"
+    },
+    "Smooth-Horizontal": {
+        "min_frames": 449,
+        "patient": "20250820081"
+    },
+    "Smooth-Vertical": {
+        "min_frames": 449,
+        "patient": "20250820081"
+    }
+}
